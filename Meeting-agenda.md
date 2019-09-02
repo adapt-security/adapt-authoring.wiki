@@ -11,12 +11,12 @@
 ## Workload
 - What needs to be done + estimates
 - Sprint planning (what goes into which sprint)
-
-## Approach
-- Planning (to replace pre-sprint planning, as we're likely only doing 2 sprints)
   - GitHub issues
   - Requirements gathering
   - Problem solving
+  - Any blockers/blocked areas
+
+## Approach
 - Sprints (1 or 2 weeks?)
   - Planning (only if anything extra is needed)
   - Daily stand-ups
