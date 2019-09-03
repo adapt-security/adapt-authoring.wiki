@@ -22,22 +22,22 @@
   - Content 10
   - Install/upgrade 3
   - Mailer 1
-- Sprint planning (what goes into which sprint)
+
+## Approach
+### 1. Sprint planning (work to go into each sprint)
   - GitHub issues
   - Requirements gathering
   - Problem solving
   - Any blockers/blocked areas
-
-## Approach
-- Sprints (1 or 2 weeks?)
+### 2. Sprints (1 or 2 weeks?)
   - Planning (only if anything extra is needed)
   - Daily stand-ups
   - Showcase
   - Retro
-- Post-sprints
+### 3. Post-sprints
   - Showcase
   - Code-reviews
-  - TODOs
+  - Anything left outstanding/next steps
 
 ## AOB
 - Problems left to solve
