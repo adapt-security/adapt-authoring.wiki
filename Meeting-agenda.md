@@ -5,6 +5,9 @@
   - Temp files (just course builds/exports?)
   - Plugins
 - Requirements
+  - Separation of the above areas
+- Questions
+  - Differentiator: user group? role?
   - Physical separation?
 - Solutions
   - 1
@@ -13,7 +16,12 @@
     - **UI customisation according to permissions**: allow UI components to be rendered (or not) according to assigned permissions (shouldn't need to perform filtering of content according to permissions, as this will be handled by the back end)
 
 ## Workload
-- What needs to be done + estimates
+- Areas of responsibility + estimates (just a scale of 1-10 complexity atm...)
+  - Assets 3
+  - Auth/Roles/Users 5
+  - Content 10
+  - Install/upgrade 3
+  - Mailer 1
 - Sprint planning (what goes into which sprint)
   - GitHub issues
   - Requirements gathering
@@ -36,10 +44,7 @@
   - Auth
   - Content
   - Assets 
-- Areas of responsibility:
-  - Assets
-  - Content
-  - Auth/Users/Roles/User groups
+- Assign leads to areas of responsibility listed above
 - What's needed? (bearing in mind we're trying to duplicate existing functionality)
   - Don't want to write specs
   - User stories?
