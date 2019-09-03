@@ -7,6 +7,10 @@
 - Requirements
   - Physical separation?
 - Solutions
+  - 1
+    - **User groups/roles**: provide a way to categorise users and assign them different permissions
+    - **Robust permissions**: should allow filtering of results on the back-end according to role/user group/sharing settings
+    - **UI customisation according to permissions**: allow UI components to be rendered (or not) according to assigned permissions (shouldn't need to perform filtering of content according to permissions, as this will be handled by the back end)
 
 ## Workload
 - What needs to be done + estimates
@@ -29,7 +33,13 @@
 
 ## AOB
 - Problems left to solve
-- Areas of responsibility
+  - Auth
+  - Content
+  - Assets 
+- Areas of responsibility:
+  - Assets
+  - Content
+  - Auth/Users/Roles/User groups
 - What's needed? (bearing in mind we're trying to duplicate existing functionality)
   - Don't want to write specs
   - User stories?
