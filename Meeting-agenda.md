@@ -24,6 +24,8 @@
   - Mailer 1
 
 ## Approach
+I anticipate we will split the team into working 'groups' (in all likelihood this will be one person). It is then that 'lead' dev's responsibility to do the following (with **1.** more of a collaborative step):
+
 ### 1. Sprint planning (work to go into each sprint)
   - GitHub issues
   - Requirements gathering
