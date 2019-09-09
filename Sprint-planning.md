@@ -3,7 +3,7 @@ Once the below has been completed, a meeting can be held to discuss any outstand
 ### Main areas of responsibility
 - **Assets**: Dan G
 - **Auth**: Nicola W
-- **Content**: Tom G, Tom T
+- **Content**: Kineo Toms
 
 ### Tasks
 1. Analyse the existing API and determine what needs to be replicated from the [API reference](https://github.com/adaptlearning/adapt_authoring/wiki/API-Reference-v1.0) and [code listing](https://github.com/adaptlearning/adapt_authoring/wiki/Lib-code-v1.0)
