@@ -9,8 +9,9 @@ Once the below has been completed, a meeting can be held to discuss any outstand
 1. Identify any problems areas/items which need to be discussed as a group
 
 ### Deliverables
-- API spec (& _**optional**_: code listing)
-- GitHub issues to map to work needed
+- Requirements (MVP, 'stretch goals')
+- API spec (& _**optional**_: code listing) -- need only be a list of API endpoints (obviously more detail === better!)
+- GitHub issues to map to work to be done
 - Estimation of effort required for MVP reqs
 - _**optional** List of use cases/user stories_
 - _**optional** Problems areas which require discussion & any blockers_
