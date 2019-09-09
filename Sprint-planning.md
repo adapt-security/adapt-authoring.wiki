@@ -1,8 +1,8 @@
 Once the below has been completed, a meeting can be held to discuss any outstanding items.
 
 ### Main areas of responsibility
-- **Assets**: Dan G
-- **Auth**: Nicola W
+- **Assets**: Dan
+- **Auth**: Nicola
 - **Content**: Kineo Toms
 
 ### Tasks
