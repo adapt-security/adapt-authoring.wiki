@@ -1,43 +1,28 @@
 # API
 ## Content 
-course, config, contentobject, article, block, component
-- /api/:type/?:id
+_(affects: course, config, contentobject, article, block, component)_
 
-OR
+`/api/:type/?:id` **OR** `/api/content/:type/?:id`
 
-- /api/content/:type/?:id
-- /api/contentplugin/:type/?:id
+Second option would eliminate any clashes with other APIs (e.g. /api/config for server config), and makes the endpoint a bit more self-explanatory
 
-This would eliminate any clashes with other APIs (e.g. /api/config for server config), and makes the endpoint a bit more self-explanatory
-***
-- /api/my/course => /api/content/course?createdBy=12345
-- /api/shared/course => /api/content/course?shared=true
-***
-- /api/contentplugin/:type/:id/enable
-- /api/contentplugin/:type/:id/disable
-- /api/contentplugin/:type/:id/update
+- `/api/my/course` => `/api/content/course?createdBy=12345`
+- `/api/shared/course` => `/api/content/course?shared=true`
 
-Schema
+## Content plugins
+- `/api/contentplugin/:type/?:id`
+- `/api/contentplugin/:type/:id/enable`
+- `/api/contentplugin/:type/:id/disable`
+- `/api/contentplugin/:type/:id/update`
 
-/api/theme/preview/:themename/:version ???
+## Adapt framework output
+- `/api/adapt/import`
+- `/api/adapt/download/:id`
+- `/api/adapt/export/:id`
+- `/api/adapt/publish/:id`
+- `/api/adapt/preview/:id`
 
-/api/duplicatecourse/:id GET
-
-/api/output/:type/preview/:courseid GET
-/api/output/:type/publish/:courseid GET
-
-/download/:tenant/:course/:title/download.zip GET
-/download/:tenant/:course GET
-/export/:tenant/:course/download.zip GET
-/export/:tenant/:course	GET
-/import	POST
-/importsource POST
-
-/preview/:tenant/:course/* GET
-
-# Code listing
-
-# AOB
-- Interchangeable schemas
-- Unit tests
-- Style guide
+## TODO
+- SCHEMAS
+- `/api/theme/preview/:themename/:version` ???
+- `/api/duplicatecourse/:id`
