@@ -1,28 +1,27 @@
 # API
-## Content 
+
+## 1. Reduce content/contentplugin APIs into a single consistent style
 _(affects: course, config, contentobject, article, block, component)_
 
-`/api/:type/?:id` **OR** `/api/content/:type/?:id`
-
-Second option would eliminate any clashes with other APIs (e.g. /api/config for server config), and makes the endpoint a bit more self-explanatory
-
-- `/api/my/course` => `/api/content/course?createdBy=12345`
-- `/api/shared/course` => `/api/content/course?shared=true`
-
-## Content plugins
+- `/api/content/:type/?:id`
 - `/api/contentplugin/:type/?:id`
 - `/api/contentplugin/:type/:id/enable`
 - `/api/contentplugin/:type/:id/disable`
 - `/api/contentplugin/:type/:id/update`
 
-## Adapt framework output
+## 1. Make output API consistent
 - `/api/adapt/import`
 - `/api/adapt/download/:id`
 - `/api/adapt/export/:id`
 - `/api/adapt/publish/:id`
 - `/api/adapt/preview/:id`
 
+## 1. Replace non-standard endpoints
+
+- `/api/my/course` => `/api/content/course?createdBy=12345`
+- `/api/shared/course` => `/api/content/course?shared=true`
+
 ## TODO
-- SCHEMAS
-- `/api/theme/preview/:themename/:version` ???
-- `/api/duplicatecourse/:id`
+- Look into overhauling schemas API (only if necessary) `/api/schemas`
+- `/api/theme/preview/:themename/:version` ??? => should assetmanager allow for this functionality?
+- `/api/duplicatecourse/:id` => should be handled by clipboard
