@@ -1,6 +1,6 @@
 # API
 
-## 1. Reduce content/contentplugin APIs into a single consistent style
+## Reduce content/contentplugin APIs into a single consistent style
 _(affects: course, config, contentobject, article, block, component)_
 
 - `/api/content/:type/?:id`
@@ -9,14 +9,14 @@ _(affects: course, config, contentobject, article, block, component)_
 - `/api/contentplugin/:type/:id/disable`
 - `/api/contentplugin/:type/:id/update`
 
-## 1. Make output API consistent
+## Make output API consistent
 - `/api/adapt/import`
 - `/api/adapt/download/:id`
 - `/api/adapt/export/:id`
 - `/api/adapt/publish/:id`
 - `/api/adapt/preview/:id`
 
-## 1. Replace non-standard endpoints
+## Replace non-standard endpoints
 
 - `/api/my/course` => `/api/content/course?createdBy=12345`
 - `/api/shared/course` => `/api/content/course?shared=true`
