@@ -1,3 +1,16 @@
+# User-stories
+
+### User types
+- **Course admin**: manages courses, but doesn't necessarily add/edit content
+- **Course creator**: creates and edits content
+- **Course viewer**: 
+
+### Stories
+-
+
+
+# Requirements
+
 # API
 
 ## Reduce content/contentplugin APIs into a single consistent style
