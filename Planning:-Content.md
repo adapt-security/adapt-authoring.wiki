@@ -1,9 +1,11 @@
 # API
 
 ## Reduce content/contentplugin APIs into a single consistent style
+## Content
 _(affects: course, config, contentobject, article, block, component)_
-
 - `/api/content/:type/?:id`
+## Content plugins
+_(affects: component, extension, menu, theme)_
 - `/api/contentplugin/:type/?:id`
 - `/api/contentplugin/:type/:id/enable`
 - `/api/contentplugin/:type/:id/disable`
