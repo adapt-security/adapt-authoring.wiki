@@ -1,12 +1,29 @@
 # User-stories
 
-### User types
-- **Course admin**: manages courses, but doesn't necessarily add/edit content
-- **Course creator**: creates and edits content
-- **Course viewer**: 
+### Definitions 
+
+#### General terms
+- **Content**: used to refer to course content, and covers: content objects (i.e. pages & menus), articles, blocks and components.
+
+#### User types
+- **Admin**: manages courses, but doesn't necessarily add/edit content
+- **Creator**: creates and edits content
+- **Viewer**: 
 
 ### Stories
--
+- As an admin, I want to be able to see which courses are in the system
+- As an admin, I want to be able to remove courses in the system
+- As a creator, I want to be able to add new courses
+- As a creator, I want to be able to import courses from existing authoring tool instances
+- As a creator, I want to be able to add content a course I have access to
+- As a creator, I want to be able to edit content a course I have access to
+- As a creator, I want to be able to remove content a course I have access to
+- As a creator, I want to be able to change the theme of a course I have access to
+- As a creator, I want to be able to change the menu of a course I have access to
+- As a creator, I want to be able to use an extension in a course I have access to
+- As a creator, I want to be able to remove an extension from a course I have access to
+- As a course owner, I want to be able to remove courses I have created/own
+
 
 
 # Requirements
