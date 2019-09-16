@@ -68,7 +68,9 @@ _(affects: component, extension, menu, theme)_
 
 ### Handle complex course/content permissions in middleware
 
-Any course-specific permissions should be added as express middleware to the `content`/`contentplugin` Routers. **Auth module should allow this**.
+Any course-specific permissions should be added as express middleware to the `content`/`contentplugin` Routers. 
+
+**Auth module should allow this**.
 
 ## TODO
 - Look into overhauling schemas API (only if necessary) `/api/schemas`
