@@ -8,7 +8,17 @@
 #### User types
 - **Admin**: manages courses, but doesn't necessarily add/edit content
 - **Creator**: creates and edits content
-- **Viewer**: 
+- **Viewer**: has read-only access to courses
+
+### General notes
+
+Course permissions should be enhanced to allow the following on a per-user/user-group basis:
+- Create
+- Edit
+- Delete (OK to be combined with edit?)
+- Preview
+- Publish
+- Export
 
 ### Stories
 - As an admin, I want to be able to see which courses are in the system
@@ -23,8 +33,10 @@
 - As a creator, I want to be able to use an extension in a course I have access to
 - As a creator, I want to be able to remove an extension from a course I have access to
 - As a course owner, I want to be able to remove courses I have created/own
-
-
+- As a course owner, I want to be able to configure who has access to a course I have created/own
+- As a viewer, I want to be able to preview a course I have access to
+- As a viewer, I want to be able to download a course I have access to
+- As a viewer, I want to be able to export a course I have access to
 
 # Requirements
 
