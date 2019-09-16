@@ -1,8 +1,6 @@
-# User-stories
+# Definitions 
 
-### Definitions 
-
-#### General terms
+## General terms
 - **Content**: used to refer to course content, and covers: content objects (i.e. pages & menus), articles, blocks and components.
 
 #### User types
@@ -20,7 +18,7 @@ Course permissions should be enhanced to allow the following on a per-user/user-
 - Publish
 - Export
 
-### Stories
+### User stories
 Given the general notes above, it probably doesn’t make sense to include the ‘role’ in the below.
 - As an admin, I want to be able to see which courses are in the system
 - As an admin, I want to be able to remove courses in the system
@@ -44,10 +42,10 @@ Given the general notes above, it probably doesn’t make sense to include the �
 # API
 
 ## Reduce content/contentplugin APIs into a single consistent style
-## Content
+### Content
 _(affects: course, config, contentobject, article, block, component)_
 - `/api/content/:type/?:id`
-## Content plugins
+### Content plugins
 _(affects: component, extension, menu, theme)_
 - `/api/contentplugin/:type/?:id`
 - `/api/contentplugin/:type/:id/enable`
