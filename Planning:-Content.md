@@ -21,6 +21,7 @@ Course permissions should be enhanced to allow the following on a per-user/user-
 - Export
 
 ### Stories
+Given the general notes above, it probably doesn’t make sense to include the ‘role’ in the below.
 - As an admin, I want to be able to see which courses are in the system
 - As an admin, I want to be able to remove courses in the system
 - As a creator, I want to be able to add new courses
