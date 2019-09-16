@@ -1,4 +1,5 @@
 ## Definitions 
+See below for definitions for any terms which are used throughout this document.
 
 ### General terms
 - **Content**: used to refer to course content, and covers: content objects (i.e. pages & menus), articles, blocks and components.
@@ -19,23 +20,23 @@ Course permissions should be enhanced to allow the following on a per-user/user-
 - Export
 
 ## User stories
-Given the general notes above, it probably doesn’t make sense to include the ‘role’ in the below.
-- As an admin, I want to be able to see which courses are in the system
-- As an admin, I want to be able to remove courses in the system
-- As a creator, I want to be able to add new courses
-- As a creator, I want to be able to import courses from existing authoring tool instances
-- As a creator, I want to be able to add content a course I have access to
-- As a creator, I want to be able to edit content a course I have access to
-- As a creator, I want to be able to remove content a course I have access to
-- As a creator, I want to be able to change the theme of a course I have access to
-- As a creator, I want to be able to change the menu of a course I have access to
-- As a creator, I want to be able to use an extension in a course I have access to
-- As a creator, I want to be able to remove an extension from a course I have access to
-- As a course owner, I want to be able to remove courses I have created/own
-- As a course owner, I want to be able to configure who has access to a course I have created/own
-- As a viewer, I want to be able to preview a course I have access to
-- As a viewer, I want to be able to download a course I have access to
-- As a viewer, I want to be able to export a course I have access to
+Given the general notes above, it probably doesn’t make sense to include the actor/‘role’ in the below.
+- I want to be able to see which courses are in the system
+- I want to be able to remove courses in the system
+- I want to be able to add new courses
+- I want to be able to import courses from existing authoring tool instances
+- I want to be able to add content a course I have access to
+- I want to be able to edit content a course I have access to
+- I want to be able to remove content a course I have access to
+- I want to be able to change the theme of a course I have access to
+- I want to be able to change the menu of a course I have access to
+- I want to be able to use an extension in a course I have access to
+- I want to be able to remove an extension from a course I have access to
+- I want to be able to remove courses I have created/own
+- I want to be able to configure who has access to a course I have created/own
+- I want to be able to preview a course I have access to
+- I want to be able to download a course I have access to
+- I want to be able to export a course I have access to
 
 ## Requirements
 
