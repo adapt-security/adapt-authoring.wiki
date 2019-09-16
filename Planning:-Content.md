@@ -70,3 +70,7 @@ _(affects: component, extension, menu, theme)_
 - Look into overhauling schemas API (only if necessary) `/api/schemas`
 - `/api/theme/preview/:themename/:version` ??? => should assetmanager allow for this functionality?
 - `/api/duplicatecourse/:id` => should be handled by clipboard
+
+## For discussion
+- Should we use a prefix for content/plugins? (i.e. `api/content`, `api/contentplugin`)
+- Should course content be restricted by user/user group/both
