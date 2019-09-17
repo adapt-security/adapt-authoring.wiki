@@ -19,29 +19,26 @@ Course permissions should be enhanced to allow the following on a per-user/user-
 - Publish
 - Export
 
-## User stories
-Given the general notes above, it probably doesn’t make sense to include the actor/‘role’ in the below.
-- I want to be able to see which courses are in the system
-- I want to be able to remove courses in the system
-- I want to be able to add new courses
-- I want to be able to import courses from existing authoring tool instances
-- I want to be able to add content a course I have access to
-- I want to be able to edit content a course I have access to
-- I want to be able to remove content a course I have access to
-- I want to be able to change the theme of a course I have access to
-- I want to be able to change the menu of a course I have access to
-- I want to be able to use an extension in a course I have access to
-- I want to be able to remove an extension from a course I have access to
-- I want to be able to remove courses I have created/own
-- I want to be able to configure who has access to a course I have created/own
-- I want to be able to preview a course I have access to
-- I want to be able to download a course I have access to
-- I want to be able to export a course I have access to
-
 ## Requirements
+| Requirement | User(s) |
+| ----------- | ------- |
+| View which courses are in the system |  |
+| Add new courses |  |
+| Import courses from existing authoring tool instances |  |
+| Remove courses |  |
+| Add content to a course I have access to |  |
+| Edit content to a course I have access to |  |
+| Remove content from a course I have access to |  |
+| Change the theme of a course I have access to |  |
+| Change the menu of a course I have access to |  |
+| Use an extension in a course I have access to |  |
+| Remove an extension from a course I have access to |  |
+| Configure who has access to a course I have created/own |  |
+| Preview a course |  |
+| Download a course |  |
+| Export a course |  |
 
 ## API
-**TODO**
 
 ### Reduce content/contentplugin APIs into a single consistent style
 #### Content
@@ -68,9 +65,7 @@ _(affects: component, extension, menu, theme)_
 
 ### Handle complex course/content permissions in middleware
 
-Any course-specific permissions should be added as express middleware to the `content`/`contentplugin` Routers. 
-
-**Auth module should allow this**.
+Any course-specific permissions should be added as express middleware to the `content`/`contentplugin` Routers. **Auth module should allow this**.
 
 ## TODO
 - Look into overhauling schemas API (only if necessary) `/api/schemas`
