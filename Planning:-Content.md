@@ -22,21 +22,21 @@ Course permissions should be enhanced to allow the following on a per-user/user-
 ## Requirements
 | Requirement | User(s) |
 | ----------- | ------- |
-| View which courses are in the system |  |
-| Add new courses |  |
-| Import courses from existing authoring tool instances |  |
-| Remove courses |  |
-| Add content to a course I have access to |  |
-| Edit content to a course I have access to |  |
-| Remove content from a course I have access to |  |
-| Change the theme of a course I have access to |  |
-| Change the menu of a course I have access to |  |
-| Use an extension in a course I have access to |  |
-| Remove an extension from a course I have access to |  |
-| Configure who has access to a course I have created/own |  |
-| Preview a course |  |
-| Download a course |  |
-| Export a course |  |
+| View which courses are in the system | `A`,`C`,`V` |
+| Add new courses | `A`,`C`,`V` |
+| Import courses from existing authoring tool instances | `A`,`C`,`V` |
+| Remove courses | `A`,`C`,`V` |
+| Add content to a course I have access to | `A`,`C`,`V` |
+| Edit content to a course I have access to | `A`,`C`,`V` |
+| Remove content from a course I have access to | `A`,`C`,`V` |
+| Change the theme of a course I have access to | `A`,`C`,`V` |
+| Change the menu of a course I have access to | `A`,`C`,`V` |
+| Use an extension in a course I have access to | `A`,`C`,`V` |
+| Remove an extension from a course I have access to | `A`,`C`,`V` |
+| Configure who has access to a course I have created/own | `A`,`C`,`V` |
+| Preview a course | `A`,`C`,`V` |
+| Download a course | `A`,`C`,`V` |
+| Export a course | `A`,`C`,`V` |
 
 ## API
 
