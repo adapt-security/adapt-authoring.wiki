@@ -3,8 +3,6 @@ Content plugins: components, extensions, menus, themes
 
 ## Generic content
 - Ability to retrieve content
-  - Ability to filter retrieved content on the server-side
-  - Ability to sort retrieved content on the server-side
 - Ability to create new content items
 - Ability to update existing content items
 - Ability to remove existing content items
@@ -40,3 +38,11 @@ Content plugins: components, extensions, menus, themes
 
 ## Tags
 - 
+
+## AbstractAPIModule
+- Ability to retrieve items
+  - Ability to filter results on API-side
+  - Ability to sort results on API-side
+- Ability to create new items
+- Ability to edit existing items
+- Ability to remove existing items
