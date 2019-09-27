@@ -2,10 +2,6 @@ Content: content object, article, block, component
 Content plugins: components, extensions, menus, themes
 
 ## Generic content
-- Ability to retrieve content
-- Ability to create new content items
-- Ability to update existing content items
-- Ability to remove existing content items
 - Ability to add tags to content items - SHOULD THIS APPLY TO ALL CONTENT TYPES?
 
 ## Course
@@ -37,7 +33,7 @@ Content plugins: components, extensions, menus, themes
 - Ability to duplicate existing content items
 
 ## Tags
-- 
+? What's covered by tags
 
 ## AbstractAPIModule
 - Ability to retrieve items
