@@ -3,8 +3,8 @@ Content plugins: components, extensions, menus, themes
 
 ## Generic content
 - Ability to retrieve content
-- Ability to filter retrieved content on the server-side
-- Ability to sort retrieved content on the server-side
+  - Ability to filter retrieved content on the server-side
+  - Ability to sort retrieved content on the server-side
 - Ability to create new content items
 - Ability to update existing content items
 - Ability to remove existing content items
