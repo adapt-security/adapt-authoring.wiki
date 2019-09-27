@@ -8,7 +8,6 @@ Content plugins: components, extensions, menus, themes
 - Ability to create new content items
 - Ability to update existing content items
 - Ability to remove existing content items
-- Ability to duplicate existing content items - SHOULD THIS BE CONTENT-ONLY?
 - Ability to add tags to content items - SHOULD THIS APPLY TO ALL CONTENT TYPES?
 
 ## Course
@@ -35,3 +34,9 @@ Content plugins: components, extensions, menus, themes
 - Ability to modify course data prior to course build
 - Ability to modify course data post build ???
 - Ability to modify course files post build ???
+
+## Clipboard
+- Ability to duplicate existing content items
+
+## Tags
+- 
