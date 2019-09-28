@@ -29,6 +29,9 @@
 - Ability to modify course files prior to course build
 - Ability to modify course data post build ???
 - Ability to modify course files post build ???
+- Generate JSON files from DB data
+- Generate source code for course
+- Do any customisations
 
 ## Clipboard
 - Ability to duplicate existing content items
