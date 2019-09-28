@@ -43,20 +43,20 @@ Course permissions should be enhanced to allow the following on a per-user/user-
 ### Reduce content/contentplugin APIs into a single consistent style
 #### Content
 _(affects: course, config, contentobject, article, block, component)_
-- `/api/content/:type/?:id`
+- `/api/content/:type/?:id` `POST,GET,PUT,DELETE`
 #### Content plugins
 _(affects: component, extension, menu, theme)_
-- `/api/contentplugin/:type/?:id`
-- `/api/contentplugin/:type/:id/enable`
-- `/api/contentplugin/:type/:id/disable`
-- `/api/contentplugin/:type/:id/update`
+- `/api/contentplugin/:type/?:id` `POST,GET,PUT,DELETE`
+- `/api/contentplugin/:type/:id/enable` `POST`
+- `/api/contentplugin/:type/:id/disable` `POST`
+- `/api/contentplugin/:type/:id/update` `POST`
 
 ### Make output API consistent
-- `/api/adapt/import`
-- `/api/adapt/download/:id`
-- `/api/adapt/export/:id`
-- `/api/adapt/publish/:id`
-- `/api/adapt/preview/:id`
+- `/api/adapt/import` `POST`
+- `/api/adapt/download/:id` `POST`
+- `/api/adapt/export/:id` `POST`
+- `/api/adapt/publish/:id` `POST`
+- `/api/adapt/preview/:id` `POST`
 
 ### Replace non-standard endpoints
 
