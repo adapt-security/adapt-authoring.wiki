@@ -44,9 +44,9 @@
 - Ability to create new items
 - Ability to edit existing items
 - Ability to remove existing items
+- Can we add functionality to existing handlers? (e.g. AM store asset file)
 
 ## Misc
-- Can we add functionality to existing handlers? (e.g. AM store asset file)
 - file upload
 - Outline each levels responsibility:
   - AbstractAPIModule:
