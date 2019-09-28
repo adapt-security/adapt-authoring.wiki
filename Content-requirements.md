@@ -2,7 +2,6 @@
 **Content plugins**: components, extensions, menus, themes
 
 ## Generic content
-- Ability to add tags to content items - SHOULD THIS APPLY TO ALL CONTENT TYPES?
 
 ## Course
 - Ability to set the theme for an existing course
@@ -11,11 +10,11 @@
 - Ability to remove an extension from an existing course
 - Ability to make the course accessible to other users
 
-## Content plugins
+## Content plugins - how do we do the below with adapt-cli?
 - Ability to view plugins in the application
-- Ability to add plugins to the application
-- Ability to remove plugins from the application
-- Ability to update plugins in the application
+- Ability to install plugins to the application (cli?)
+- Ability to remove plugins from the application (cli?)
+- Ability to update plugins in the application (cli?)
 - Ability to disable plugins in the application
 - Ability to add a plugin to every new course
 
@@ -33,7 +32,8 @@
 - Ability to duplicate existing content items
 
 ## Tags
-? What's covered by tags
+- CRUD
+- Plugin to add tags to any DB item
 
 ## AbstractAPIModule
 - Ability to retrieve items
@@ -42,3 +42,7 @@
 - Ability to create new items
 - Ability to edit existing items
 - Ability to remove existing items
+
+- Can we add functionality to existing handlers? (e.g. AM store asset file)
+- file upload
+- 
