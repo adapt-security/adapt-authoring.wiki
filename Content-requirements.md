@@ -25,6 +25,7 @@
 - Ability to export the source code for a course in a format recognised by the framework tools
 - Ability to download a course export
 - Ability to modify course data prior to course build
+- Ability to modify course files prior to course build
 - Ability to modify course data post build ???
 - Ability to modify course files post build ???
 
