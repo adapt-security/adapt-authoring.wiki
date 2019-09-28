@@ -25,13 +25,16 @@
 - Ability to download a 'runnable' course package
 - Ability to export the source code for a course in a format recognised by the framework tools
 - Ability to download a course export
-- Ability to modify course data prior to course build
-- Ability to modify course files prior to course build
-- Ability to modify course data post build ???
-- Ability to modify course files post build ???
-- Generate JSON files from DB data
-- Generate source code for course
-- Do any customisations
+- Build process:
+  1. Generate JSON files from DB data
+  1. Generate source code for course
+  1. Pre-build customisations
+    - Ability to modify course data prior to course build
+    - Ability to modify course files prior to course build
+  1. Run framework build
+  1. Post-build customisations
+    - Ability to modify course data post build ???
+    - Ability to modify course files post build ???
 
 ## Clipboard
 - Ability to duplicate existing content items
