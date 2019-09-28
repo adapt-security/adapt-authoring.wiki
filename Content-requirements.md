@@ -2,6 +2,7 @@
 **Content plugins**: components, extensions, menus, themes
 
 ## Generic content
+- How to handle hierarchical content creation/deletion (hooks/events?)
 
 ## Course
 - Ability to set the theme for an existing course
@@ -46,4 +47,16 @@
 
 - Can we add functionality to existing handlers? (e.g. AM store asset file)
 - file upload
-- 
+- Outline each levels responsibility:
+  - AbstractAPIModule:
+    - Content
+      - Contentobject
+      - Page
+      - Article
+      - Block
+      - Component
+    - Contentplugin
+      - Component
+      - Extension
+      - Menu
+      - Theme
