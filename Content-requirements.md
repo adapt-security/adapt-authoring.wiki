@@ -1,5 +1,5 @@
-Content: content object, article, block, component
-Content plugins: components, extensions, menus, themes
+**Content**: content object, article, block, component<br>
+**Content plugins**: components, extensions, menus, themes
 
 ## Generic content
 - Ability to add tags to content items - SHOULD THIS APPLY TO ALL CONTENT TYPES?
