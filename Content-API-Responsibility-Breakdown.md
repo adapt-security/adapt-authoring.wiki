@@ -1,0 +1,15 @@
+## Misc
+- file upload
+- Outline each levels responsibility:
+  - AbstractAPIModule:
+    - Content
+      - Contentobject
+      - Page
+      - Article
+      - Block
+      - Component
+    - Contentplugin
+      - Component
+      - Extension
+      - Menu
+      - Theme
