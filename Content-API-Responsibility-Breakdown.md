@@ -1,5 +1,5 @@
 ## Inheritance hierarchy
-  - AbstractAPIModule:
+  - AbstractAPIModule
     - Content
       - Contentobject
       - Page
