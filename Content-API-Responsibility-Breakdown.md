@@ -38,12 +38,7 @@
 ### Component
 
 ## Contentplugin
-- `/contentplugin/?:id` `GET`: 
-  - Filter results
-  - Sort results
-- `/contentplugin/?:id` `POST`
-- `/contentplugin/?:id` `PUT`/`PATCH`
-- `/contentplugin/?:id` `DELETE`
+- Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
 - `/contentplugin/:id/install` `POST`
   - CLI?
 - `/contentplugin/:id/uninstall` `POST`
