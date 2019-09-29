@@ -38,17 +38,17 @@
 ### Component
 
 ## Contentplugin
-- `/contentplugin` `GET`: 
+- `/contentplugin/?:id` `GET`: 
   - Filter results
   - Sort results
-- `/contentplugin` `POST`
-- `/contentplugin` `PUT`/`PATCH`
-- `/contentplugin` `DELETE`
-- `/contentplugin/install` `POST`
+- `/contentplugin/?:id` `POST`
+- `/contentplugin/?:id` `PUT`/`PATCH`
+- `/contentplugin/?:id` `DELETE`
+- `/contentplugin/:id/install` `POST`
   - CLI?
-- `/contentplugin/uninstall` `POST`
+- `/contentplugin/:id/uninstall` `POST`
   - CLI?
-- `/contentplugin/update` `POST`
+- `/contentplugin/:id/update` `POST`
   - CLI?
 - Ability to disable plugins in the application
 - Ability to add a plugin to every new course
