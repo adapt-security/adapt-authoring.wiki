@@ -22,6 +22,8 @@
 - Allow extending of base handler functionality
 
 ## Content
+- Route: `/api/content/:type`
+- Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
 
 ### Course
 
@@ -38,12 +40,13 @@
 ### Component
 
 ## Contentplugin
+- Route: `/api/contentplugin/:type`
 - Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
-- `/contentplugin/:id/install` `POST`
+- `/:id/install` `POST`
   - CLI?
-- `/contentplugin/:id/uninstall` `POST`
+- `/:id/uninstall` `POST`
   - CLI?
-- `/contentplugin/:id/update` `POST`
+- `/:id/update` `POST`
   - CLI?
 - Ability to disable plugins in the application
 - Ability to add a plugin to every new course
