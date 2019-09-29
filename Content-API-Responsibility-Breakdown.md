@@ -28,7 +28,7 @@
 - Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
 
 ### Config 
-- Route: `/api/content/course`
+- Route: `/api/content/config`
 - Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
 
 ### Content object
