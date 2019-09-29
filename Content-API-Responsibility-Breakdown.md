@@ -38,10 +38,18 @@
 ### Component
 
 ## Contentplugin
-- Ability to view plugins in the application
-- Ability to install plugins to the application (cli?)
-- Ability to remove plugins from the application (cli?)
-- Ability to update plugins in the application (cli?)
+- `GET`: 
+  - Filter results
+  - Sort results
+- `POST`
+- `PUT`/`PATCH`
+- `DELETE`
+- `/install` `POST`
+  - CLI?
+- `/uninstall` `POST`
+  - CLI?
+- `/update` `POST`
+  - CLI?
 - Ability to disable plugins in the application
 - Ability to add a plugin to every new course
 
