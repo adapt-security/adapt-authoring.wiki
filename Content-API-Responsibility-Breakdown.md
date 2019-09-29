@@ -22,22 +22,34 @@
 - Allow extending of base handler functionality
 
 ## Content
-- Route: `/api/content/:type`
-- Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
 
 ### Course
+- Route: `/api/content/course`
+- Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
 
 ### Config 
+- Route: `/api/content/course`
+- Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
 
-### Contentobject
+### Content object
+- Route: `/api/content/contentobject`
+- Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
 
 ### Page
+- Route: `/api/content/page`
+- Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
 
 ### Article
+- Route: `/api/content/article`
+- Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
 
 ### Block
+- Route: `/api/content/block`
+- Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
 
 ### Component
+- Route: `/api/content/component`
+- Enabled methods: `GET`, `POST`, `PUT`/`PATCH`, `DELETE`
 
 ## Contentplugin
 - Route: `/api/contentplugin/:type`
