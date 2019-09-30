@@ -108,9 +108,10 @@
   - Update existing content plugins
   - Expose framework schemas to front-end
     - Switch to `.js` format
-  - Store `createdAt`, `updatedAt` on content items on `POST`/`PUT`
+  - Store `createdAt`, `updatedAt`/`updatedBy` on content items on `POST`/`PUT`
   - Blacklist schema attributes
   - Enable extensions by default on course create
   - List courses using a content plugin
   - ??? How to handle rebuilds (currently 'rebuild' file written at specific points) - can this be defined in the schemas?
-  - ??? Handle _sortOrder (note: should specify _sortOrder from UI-side query)
+  - ??? Need to handle _sortOrder in the case that the position's changed/item removed (note: should specify _sortOrder from UI-side query) -- should this be sent from the UI-side?
+  - 
