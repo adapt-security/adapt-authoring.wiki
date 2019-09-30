@@ -93,4 +93,6 @@
   - Extension
   - Menu
   - Theme
-- 
+- Enable plugin(s) for a single course
+- Disable plugin(s) for a single course
+- Set visibility of a course (sharing)
