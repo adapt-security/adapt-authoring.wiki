@@ -96,3 +96,5 @@
 - Enable plugin(s) for a single course
 - Disable plugin(s) for a single course
 - Set visibility of a course (sharing)
+- Clean up content children on delete
+- Add children on create(?)
