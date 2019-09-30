@@ -98,3 +98,6 @@
 - Set visibility of a course (sharing)
 - Clean up content children on delete
 - Add children on create(?)
+- Install new content plugins
+- Uninstall new content plugins
+- Update existing content plugins
