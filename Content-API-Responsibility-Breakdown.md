@@ -101,3 +101,4 @@
 - Install new content plugins
 - Uninstall new content plugins
 - Update existing content plugins
+- Expose 
