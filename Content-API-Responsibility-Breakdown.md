@@ -80,15 +80,17 @@
 - Calling APIs internally
 
 ## To-do list
-- Modules:
+- Abstract modules:
   - Content
+  - Contentplugin
+- Modules:
   - Contentobject
   - Page
   - Article
   - Block
   - Component
-  - Contentplugin
   - Component
   - Extension
   - Menu
   - Theme
+- 
