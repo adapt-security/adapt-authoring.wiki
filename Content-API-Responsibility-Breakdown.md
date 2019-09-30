@@ -78,3 +78,17 @@
 ## Other 
 - Ability to make the course accessible to other users
 - Calling APIs internally
+
+## To-do list
+- Modules:
+  - Content
+  - Contentobject
+  - Page
+  - Article
+  - Block
+  - Component
+  - Contentplugin
+  - Component
+  - Extension
+  - Menu
+  - Theme
