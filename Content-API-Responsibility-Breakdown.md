@@ -93,12 +93,15 @@
   - Extension
   - Menu
   - Theme
+- Additional behaviour:
 - Enable plugin(s) for a single course
-- Disable plugin(s) for a single course
-- Set visibility of a course (sharing)
-- Clean up content children on delete
-- Add children on create(?)
-- Install new content plugins
-- Uninstall new content plugins
-- Update existing content plugins
-- Expose 
+  - Disable plugin(s) for a single course
+  - Set visibility of a course (sharing)
+  - Clean up content children on delete
+  - Add children on create(?)
+  - Install new content plugins
+  - Uninstall new content plugins
+  - Update existing content plugins
+  - Expose framework schemas to front-end
+    - Switch to `.js` format
+  - Store `createdAt`, `updatedAt` on content items on `POST`/`PUT`
