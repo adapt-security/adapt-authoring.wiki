@@ -1,15 +1,16 @@
 ## Modules
 - Content **_abstract_**
+  - Contentobject
+  - Page
+  - Article
+  - Block
+  - Component
 - Contentplugin **_abstract_**
-- Contentobject
-- Page
-- Article
-- Block
-- Component
-- Component
-- Extension
-- Menu
-- Theme
+  - Component
+  - Extension
+  - Menu
+  - Theme
+- Schema
 - **Clipboard** (outside of scope?)
 - **Tags** (outside of scope?)
 
