@@ -38,5 +38,5 @@
 - Need to handle _sortOrder in the case that the position's changed/item removed (note: should specify _sortOrder from UI-side query) -- should this be sent from the UI-side?
 - Need to look at how DB data is populated (particularly defaults):
   - Globals
-  - Extension data
+  - Extension data (both on and off)
   - ... anything else?
