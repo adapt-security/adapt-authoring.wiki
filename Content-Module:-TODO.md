@@ -40,3 +40,4 @@
   - Globals
   - Extension data (both on and off)
   - ... anything else?
+- Theme presets?
