@@ -10,8 +10,8 @@
 - Extension
 - Menu
 - Theme
-- **Clipboard**
-- **Tags**
+- **Clipboard** (outside of scope?)
+- **Tags** (outside of scope?)
 
 ## Additional behaviour
 - Content permissions: should just check for permissions on course?
@@ -32,7 +32,7 @@
 - List courses using a content plugin
 - Course creation adds full write permissions to course(?)
 
-## Discussion
+## For discussion
 - Mapping `.js` server schemas to Backbone Forms
 - How to handle rebuilds (currently 'rebuild' file written at specific points) - can this be defined in the schemas?
 - Need to handle _sortOrder in the case that the position's changed/item removed (note: should specify _sortOrder from UI-side query) -- should this be sent from the UI-side?
