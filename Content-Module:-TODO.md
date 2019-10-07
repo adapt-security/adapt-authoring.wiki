@@ -40,5 +40,6 @@
 - Need to look at how DB data is populated (particularly defaults):
   - Globals
   - Extension data (both on and off)
+  - Merge all Bower plugin collections
   - ... anything else?
 - Theme presets?
