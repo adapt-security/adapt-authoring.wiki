@@ -16,8 +16,7 @@
 ## Groups
 - Group management area
 - Ability to CRUD groups
-- The dashboard 
+- Dashboard filtering by group
 
 ## Roles
 - Predefined roles which cannot be changed (names might be different but these will be equivalent to) Super Admin, Course Creator, Authenticated User
-- 
