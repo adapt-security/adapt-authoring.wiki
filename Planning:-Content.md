@@ -43,10 +43,10 @@ Course permissions should be enhanced to allow the following on a per-user/user-
 ### Reduce content/contentplugin APIs into a single consistent style
 #### Content
 _(affects: course, config, contentobject, article, block, component)_
-- `/api/content/:type/?:id` `POST,GET,PUT,DELETE`
+- `/api/content/:type/:id?` `POST,GET,PUT,DELETE`
 #### Content plugins
 _(affects: component, extension, menu, theme)_
-- `/api/contentplugin/:type/?:id` `POST,GET,PUT,DELETE`
+- `/api/contentplugin/:type/:id?` `POST,GET,PUT,DELETE`
 - `/api/contentplugin/:type/:id/enable` `POST`
 - `/api/contentplugin/:type/:id/disable` `POST`
 - `/api/contentplugin/:type/:id/update` `POST`
