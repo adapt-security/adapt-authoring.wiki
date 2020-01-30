@@ -7,7 +7,7 @@ Parameter | Type | Default | Description
 plugin | String | `""` | Optional. Title of plugin e.g. `contrib-languagePicker` and optional version e.g. `@4.0.0`
 cwd | String | `process.cwd()` | Optional. Root path of the framework installation
 #### Returns
-`Promise` resolving to the plugin's parsed bower JSON.
+`Promise` resolving to the plugin(s) parsed bower JSON.
 
 ### Uninstall
 ```js
