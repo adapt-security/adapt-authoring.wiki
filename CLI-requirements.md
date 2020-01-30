@@ -7,7 +7,7 @@ Parameter | Type | Default | Description
 plugin | String | `""` | Optional. Title of plugin e.g. `contrib-languagePicker` and optional version e.g. `@4.0.0`
 cwd | String | `process.cwd()` | Optional. Root path of the framework installation
 #### Returns
-`Promise`
+`Promise` resolving to the plugin's parsed bower JSON.
 
 ### Uninstall
 ```js
@@ -29,7 +29,7 @@ Parameter | Type | Default | Description
 plugin | String | `""` | Optional. Title of plugin e.g. `contrib-accordion` and optional version e.g. `@5.0.0`
 cwd | String | `process.cwd()` | Optional. Root path of the framework installation
 #### Returns
-`Promise`
+`Promise` resolving to the plugin's parsed bower JSON.
 
 ```js
 .getUpdateInfo(plugin: "", cwd: process.cwd())
@@ -39,7 +39,7 @@ Parameter | Type | Default | Description
 plugin | String | `""` | Optional. Title of plugin e.g. `contrib-matching`
 cwd | String | `process.cwd()` | Optional. Root path of the framework installation
 #### Returns
-Array/object with plugin update info e.g.
+`Promise` resolving to array/object with plugin update info e.g.
 ```json
 [
   {
