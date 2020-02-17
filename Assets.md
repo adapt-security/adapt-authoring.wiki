@@ -2,11 +2,11 @@
 To provide a back-end API for managing assets in the system. This API should be able to perform simple CRUD operations as well as some other more specialised functions.
 
 ## Original 'concept & vision' definition:
-Below is a snippet from the 'Concept and Vision' document which outlines the original intention of assets/asset management:
+Below is a snippet from the [Concept and Vision](https://github.com/adaptlearning/documentation/blob/master/02_authoring_tool/01_concept_and_vision/adapt_authoring_concept_and_vision.pdf) document which outlines the original intention of assets/asset management:
 
-_A part of the system, which enables the management of media files, including in-particular imagery. The purpose behind this is to enable the management of reusable resources and be able to report on their usage. For example:_
-  _- Reporting on the number of times a licensed image have been used_
-  _- Ability to change an asset centrally and get an overview of which courses use it and would need to be re-published for the change to take effect._
+> A part of the system, which enables the management of media files, including in-particular imagery. The purpose behind this is to enable the management of reusable resources and be able to report on their usage. For example:
+>  - Reporting on the number of times a licensed image have been used
+>  - Ability to change an asset centrally and get an overview of which courses use it and would need to be re-published for the change to take effect.
 
 ## Legacy features
 - Asset upload
