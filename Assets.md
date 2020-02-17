@@ -1,0 +1,41 @@
+## Goal
+To provide a back-end API for managing assets in the system. This API should be able to perform simple CRUD operations as well as some other more specialised functions.
+
+## Original 'concept & vision' definition:
+Below is a snippet from the 'Concept and Vision' document which outlines the original intention of assets/asset management:
+
+_A part of the system, which enables the management of media files, including in-particular imagery. The purpose behind this is to enable the management of reusable resources and be able to report on their usage. For example:_
+  _- Reporting on the number of times a licensed image have been used_
+  _- Ability to change an asset centrally and get an overview of which courses use it and would need to be re-published for the change to take effect._
+
+## Legacy features
+- Asset upload
+  * Metadata saved in DB
+  * File stored in local file system
+  * Thumbnail generated for file
+- Update of asset metadata (e.g. title, description)
+- Serving of file/thumbnail via API
+- Tracking of asset usage throughout courses (temperamental)
+- 'Soft' delete of assets (i.e. restriction from use in course, but not removed from system)
+
+## Points for discussion
+- Should use `AbstractApiModule`, which will cover the basic API set-up
+- API endpoints:
+  * `POST /`
+  * `GET /`
+  * `PUT /`
+  * `DELETE /`?
+  - `POST /query`
+- Asset storage
+  * Should be able to support multiple asset 'repositories' (e.g. local, SVN, One Drive)
+    - Requirements?
+    - Thumbnails
+      * Video thumb (on rollover)
+- How do we track usage/instances of assets in courses
+- Is there a need for an optimisation pipeline? (could just need a hook for third-party code to use)
+  - Image upload
+  - Image download (i.e. add to course)
+  - Course build
+
+## Requirements
+- ???
