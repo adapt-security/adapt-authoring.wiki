@@ -19,6 +19,7 @@ Below is a snippet from the [Concept and Vision](https://github.com/adaptlearnin
 - 'Soft' delete of assets (i.e. restriction from use in course, but not removed from system)
 
 ## Points for discussion
+- What is an 'asset' (i.e. what kind of media should we support)
 - Should use `AbstractApiModule`, which will cover the basic API set-up
 - API endpoints:
   * `POST /`
@@ -36,6 +37,7 @@ Below is a snippet from the [Concept and Vision](https://github.com/adaptlearnin
   - Image upload
   - Image download (i.e. add to course)
   - Course build
+- Generic/reusable file upload API (to be used by other modules such as plugin manager)
 
 ## Requirements
 - ???
