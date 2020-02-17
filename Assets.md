@@ -60,8 +60,8 @@ Below is a snippet from the [Concept and Vision](https://github.com/adaptlearnin
 - Should be able to support multiple asset 'repositories'
 - Thumbnails (images & videos)
 - Need to track where assets are used in courses (needs fleshing out)
-- Generic/reusable file upload API (currently needed for assets, course import, plugin upload). Express middleware?
 - Research uses for an optimisation pipeline for images/video
-- File size limit
-- Investigate security restrictions for incoming files
+- Generic/reusable file upload API (currently needed for assets, course import, plugin upload). Express middleware?
+  * Investigate security restrictions for incoming files
+  * File size limit
 
