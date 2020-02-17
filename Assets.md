@@ -26,7 +26,7 @@ Below is a snippet from the [Concept and Vision](https://github.com/adaptlearnin
   * `GET /`
   * `PUT /`
   * `DELETE /`?
-  - `POST /query`
+  * `POST /query`
 - Asset storage
   * Should be able to support multiple asset 'repositories' (e.g. local, SVN, One Drive)
     - Requirements?
@@ -36,7 +36,6 @@ Below is a snippet from the [Concept and Vision](https://github.com/adaptlearnin
 - Is there a need for an optimisation pipeline? (could just need a hook for third-party code to use)
   - Image upload
   - Image download (i.e. add to course)
-  - Course build
 - Generic/reusable file upload API (to be used by other modules such as plugin manager)
 
 ## Requirements
@@ -47,3 +46,22 @@ Below is a snippet from the [Concept and Vision](https://github.com/adaptlearnin
 - [adapt-authoring-api](https://github.com/adapt-security/adapt-authoring-api/)
 - [adapt-authoring-content](https://github.com/adapt-security/adapt-authoring-content)
 - [tagsModule](https://github.com/adapt-security/adapt-authoring-tags/blob/master/lib/tagsModule.js)
+
+## Notes
+- Asset module
+- File storage module
+- No permissions needed (...yet)
+- Allow asset 'bundles' (e.g. animations)
+- Allow .zip assets
+- Update of asset files
+- Delete of assets (+ files)
+- 'Recycle bin' to allow undo of deleted assets
+- Local file storage
+- Should be able to support multiple asset 'repositories'
+- Thumbnails (images & videos)
+- Need to track where assets are used in courses (needs fleshing out)
+- Generic/reusable file upload API (currently needed for assets, course import, plugin upload). Express middleware?
+- Research uses for an optimisation pipeline for images/video
+- File size limit
+- Investigate security restrictions for incoming files
+
