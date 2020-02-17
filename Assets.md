@@ -41,3 +41,9 @@ Below is a snippet from the [Concept and Vision](https://github.com/adaptlearnin
 
 ## Requirements
 - ???
+
+## Resources
+- [AbstractModule](https://github.com/adapt-security/adapt-authoring-core/blob/master/lib/abstractmodule.js)
+- [adapt-authoring-api](https://github.com/adapt-security/adapt-authoring-api/)
+- [adapt-authoring-content](https://github.com/adapt-security/adapt-authoring-content)
+- [tagsModule](https://github.com/adapt-security/adapt-authoring-tags/blob/master/lib/tagsModule.js)
