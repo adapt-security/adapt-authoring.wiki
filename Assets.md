@@ -25,7 +25,7 @@ Below is a snippet from the [Concept and Vision](https://github.com/adaptlearnin
   * `POST /`
   * `GET /`
   * `PUT /`
-  * `DELETE /`?
+  * `DELETE /`
   * `POST /query`
 - Asset storage
   * Should be able to support multiple asset 'repositories' (e.g. local, SVN, One Drive)
