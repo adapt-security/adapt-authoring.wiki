@@ -31,11 +31,7 @@ The Adapt server module maps Express functionality as closely as possible, and a
 
 It is important to understand how the Express stack works, particularly with regards to the execution order of middleware and handlers. For more details on route handling, see the [Express documentation]().
 
-<br>For full details on what should be returned by _def_, see the [Api#def reference](../class/adapt_authoring_restructure/adapt-authoring-api/lib/module.js~Api.html#static-get-def).
-
-
-
-Some example configurations:
+### Example configurations
 ```js
 /**
 * Basic configuration
@@ -77,5 +73,49 @@ async setValues() {
     }
   ];
 }
+```
 
+## Using default route configuration
+Instead of defining each route yourself, the AbstractApiModule class also gives you a set of default routes which you can use if you wish:
+```js
+[
+  // POST, no params
+  {
+    route: '/',
+    modifying: true,
+    handlers: {
+      post: this.requestHandler()
+    }
+  },
+  // GET, optional _id param
+  {
+    route: '/:_id?',
+    handlers: {
+      get: this.requestHandler()
+    }
+  },
+  // PUT/DELETE, mandatory _id param
+  {
+    route: '/:_id',
+    modifying: true,
+    handlers: {
+      put: this.requestHandler(),
+      delete: this.requestHandler()
+    }
+  },
+  // POST custom query handler
+  {
+    route: '/query',
+    validate: false,
+    handlers: {
+      post: this.queryHandler()
+    }
+  }
+];
+```
+To use the above configuration, you simply need to call the `useDefaultRouteConfig` function:
+```js
+async setValues() {
+  this.useDefaultRouteConfig();
+}
 ```
