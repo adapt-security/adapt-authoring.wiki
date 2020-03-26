@@ -4,9 +4,10 @@ The `adapt-authoring-api` module makes defining custom APIs simple by providing 
 
 By extending the [AbstractAPIModule](../class/adapt_authoring_restructure/adapt-authoring-api/lib/module.js~AbstractApiModule.html) class, you get the following as standard:
 - Boiler-plate code for defining router and endpoints
-- Default handlers for CRUD operations (with support for querying)
+- Default handlers for incoming HTTP requests (with support for querying)
 - Support for custom middleware
 - Auto-loading of database schemas
+- Automated (and overridable) database interaction
 
 ## Defining your API
 
