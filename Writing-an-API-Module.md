@@ -11,45 +11,71 @@ By extending the [AbstractAPIModule](../class/adapt_authoring_restructure/adapt-
 
 ## Defining your API
 
-At the very least, each new Api subclass must override the static `def` variable. This is then used by the [AbstractApiModule base-class](../class/adapt_authoring_restructure/adapt-authoring-api/lib/module.js~AbstractApiModule.html) to set up the API router, as well as any middleware and route handlers. Here are a few tips:
+To define an API, all you need to do is override the `setValues` function, making sure to change the values as appropriate. 
 
-- Use the API's middleware to perform any tasks which are common to all routes, such as checking and formatting the request params
+See the below table for all values:
+
+| Attribute | Type | Description | Optional |
+| --------- | ---- | ----------- | -------- |
+| `root` | `String` | This value will be used as the route for any URLs (e.g. `/api/mymodule`). | `false` |
+| `router` | `Router` | The Router instance used for HTTP requests. If not defined, a new router will be created using the `root` value. | `true` |
+| `routes` | `Array<ApiRoute>` | Definitions for any routes to be added to the API router. | `false` |
+| `collectionName` | `String` | Default DB collection to store data to (can be overridden by individual handlers). | `false` |
+
+The Adapt server module maps Express functionality as closely as possible, and as such adopts the same middleware/handler concepts (with a few minor changes). Here are a few useful notes/tips:
+- The `route` attribute of each route definition is very powerful, and handles params/queries/etc. in the same way as Express (see [the Express docs](https://expressjs.com/en/guide/routing.html) for more).
+- Use the API's middleware to perform any tasks which are common to all routes, such as checking and formatting the request data
 - You only need to specify route handlers for the routes/HTTP methods you want to enable, access will be blocked to any route/HTTP method combinations you haven't defined
 - You can run route-specific middleware by adding it as a handler to the route config (see example 2. below)
+
+
+It is important to understand how the Express stack works, particularly with regards to the execution order of middleware and handlers. For more details on route handling, see the [Express documentation]().
 
 <br>For full details on what should be returned by _def_, see the [Api#def reference](../class/adapt_authoring_restructure/adapt-authoring-api/lib/module.js~Api.html#static-get-def).
 
 
 
 Some example configurations:
-```javascript
-/*
-* 1. Basic configuration
+```js
+/**
+* Basic configuration
 */
-{
-  name: 'helloworld',
-  routes: [{
-    route: '/',
-    handlers: { get: (req, res, next) => { res.send('Hello world!') } }
-  }]
-}
-/*
-* 2. Full configuration
-*/
-{
-  name: 'helloworld',
-  schemas: [ HelloWorldModel ],
-  middleware: [ middlewareFunction ],
-  routes: [
-    {
-      route: '/:id?',
-      handlers: {
-        post: [beforePost, postFunction, afterPost],
-        get: getFunction,
-        put: putFunction,
-        delete: deleteFunction
+async setValues() {
+  const server = await this.app.waitForModule('server');
+  this.root = 'myapi';
+  this.collectionName = 'mycollection';
+  this.router = server.api.createChildRouter('myapi'); // optional
+  this.router.addMiddleware(this.myMiddleware);
+  this.routes = [
+    { 
+      route: '/', 
+      handlers: { // if you need reference to 'this' in your handler, remember to bind
+        get: this.myRequestHandler.bind(this) 
+      }
+    },
+    { 
+      route: '/two', 
+      handlers: { // example of route-level middleware
+        post: [ this.myOtherMiddleware, this.myPostHandler ] 
       }
     }
-  ]
+  ];
 }
+/**
+* Custom route configuration
+*/
+async setValues() {
+  // @note other values omitted for brevity
+  this.routes = [
+    { 
+      route: '/', 
+      schemaName: 'myschema', // can specify custom schema/collection like this
+      collectionName: 'myothercollection',
+      handlers: { 
+        get: this.myRequestHandler.bind(this) 
+      }
+    }
+  ];
+}
+
 ```
