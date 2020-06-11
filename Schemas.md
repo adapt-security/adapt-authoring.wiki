@@ -1,6 +1,14 @@
-`GET`
-- Single object?
-
+## Requirements
+- Single parent inheritance (i.e. able to inherit all properties from an existing schema)
+- Conditional composition (i.e. able to add arbitrary extra properties to an existing schema without need for inheritance)
+- Ideally single schema output, for easier integration with UI + AJV (i.e. don't want different approach for each)
+- Deep defaults
+- API to retrieve schema
+- BBF integration
+- $merge
+  - Doesn't work out-of-the-box with BBF (need a way to resolve the ancestor properties)
+  - AJV doesn't apply defaults with `$ref` schemas
+  - Doesn't solve composition problem (inheritance chain is 1-to-1, we need 1-to-*)
 ## API changes
 ### Legacy approach
 1. On opening the app, the client requests a package of all schemas from the server
