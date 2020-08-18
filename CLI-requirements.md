@@ -1,6 +1,6 @@
 ### Install
 ```js
-.install(plugin = "", cwd: process.cwd())
+.install(plugin = "", cwd = process.cwd())
 ```
 Parameter | Type | Default | Description
 -- | -- | -- | --
@@ -11,7 +11,7 @@ cwd | String | `process.cwd()` | Optional. Root path of the framework installati
 
 ### Uninstall
 ```js
-.uninstall(plugin, cwd: process.cwd())
+.uninstall(plugin, cwd = process.cwd())
 ```
 Parameter | Type | Default | Description
 -- | -- | -- | --
@@ -22,7 +22,7 @@ cwd | String | `process.cwd()` | Optional. Root path of the framework installati
 
 ### Update
 ```js
-.update(plugin = "", cwd: process.cwd())
+.update(plugin = "", cwd = process.cwd())
 ```
 Parameter | Type | Default | Description
 -- | -- | -- | --
@@ -32,7 +32,7 @@ cwd | String | `process.cwd()` | Optional. Root path of the framework installati
 `Promise` resolving to the plugin's parsed bower JSON.
 
 ```js
-.getUpdateInfo(plugin = "", cwd: process.cwd())
+.getUpdateInfo(plugin = "", cwd = process.cwd())
 ```
 Parameter | Type | Default | Description
 -- | -- | -- | --
