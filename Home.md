@@ -53,3 +53,27 @@ Example package.json (for demonstration purposes):
   }
 }
 ```
+
+
+```
+const path = require('path');
+
+const fromTemp = (...args) => path.join(process.cwd(), 'temp', ...args);
+
+module.exports = {
+  "adapt-authoring-roles": {
+    "roleDefinitions": [
+      {
+        "shortName": "superuser",
+        "displayName": "Super user",
+        "scopes": ["*:*"]
+      }
+    ],
+    "defaultRoles": ["superuser"]
+  }
+  "adapt-authoring-sessions": {
+    "secret": "thisismyauthtokensecret",
+    "sameSite": 'strict'
+  }
+};
+```
