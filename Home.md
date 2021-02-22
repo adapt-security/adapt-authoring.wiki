@@ -73,3 +73,51 @@ module.exports = {
   }
 };
 ```
+```
+ "roleDefinitions": [
+      {
+        "shortName": "authduser",
+        "displayName": "Authenticated User",
+        "scopes": [
+          "clear:session",
+          "read:config",
+          "read:lang",
+          "write:me",
+          "disavow:auth",
+        ]
+      },
+      {
+        "shortName": "contentcreator",
+        "displayName": "Content creator",
+        "extends": 'authduser',
+        "scopes": [
+          "read:schema",
+          "read:content",
+          "read:contentplugin",
+          "write:content",
+          "preview:adapt",
+          "publish:adapt",
+          "import:adapt",
+          "export:adapt",
+          "read:tags",
+          "write:tags",
+          "read:revisions"
+        ],
+      },
+      {
+        "shortName": "superuser",
+        "displayName": "Super user",
+        "scopes": ["*:*"]
+      },
+      {
+        "shortName": "useradmin",
+        "displayName": "User admin",
+        "scopes": [
+          "read:users",
+          "register:users",
+          "write:users"
+        ]
+      }
+    ],
+    "defaultRoles": ["authduser"]
+```
