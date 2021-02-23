@@ -74,7 +74,8 @@ module.exports = {
 };
 ```
 ```
- "roleDefinitions": [
+module.exports = {
+  "roleDefinitions": [
       {
         "shortName": "authduser",
         "displayName": "Authenticated User",
@@ -120,4 +121,5 @@ module.exports = {
       }
     ],
     "defaultRoles": ["authduser"]
+}
 ```
