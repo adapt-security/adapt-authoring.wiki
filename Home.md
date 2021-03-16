@@ -1,6 +1,6 @@
 ## Welcome to the adapt-authoring wiki!
 
-### [Full documentation here](http://code.tomtaylor.name/ls/esdoc/index.html).
+### [Full documentation here](http://code.tomtaylor.name/ls/adaptdocs).
 
 ## Useful docs
 
