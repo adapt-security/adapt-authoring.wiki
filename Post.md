@@ -64,9 +64,9 @@ The aim here was to provide more power to developers to add their own custom con
 ### Continuous integration pipeline
 
 We wanted to make more use of a continuous integration (CI) pipeline to automate repetitive tasks and take some pressure from the development team when it comes to releases. Tasks which we intend to add to the CI process are:
-Code linting
-Unit testing
--Documentation generation
+- Code linting
+- Unit testing
+- Documentation generation
 
 ## Module list
 
