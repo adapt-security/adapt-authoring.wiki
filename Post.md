@@ -38,7 +38,7 @@ This includes:
 - Heavy use of promises and async/await (replacing the older callback approach)
 - Move away from ‘var’ variable declarations in favour of let/const to avoid scope pollution etc.
 - Use of arrow functions to avoid scope-based errors
-- Adoption of native loops and other helper functions, removing the need for third-party helper libraries
+- Adoption of native loops and other helper functions
 
 What this results in is much cleaner, more readable code with less reliance on third-party helper libraries such as Underscore.js and Async/Q. The new code should also be much less error-prone code thanks to ES6 features such as the scope improvements (e.g. arrow functions).
 
@@ -46,16 +46,16 @@ What this results in is much cleaner, more readable code with less reliance on t
 
 One big area which needed improvement was the developer documentation, which consisted of an ad-hoc collection of documents with no real structure. For this release, we have included full API documentation (made possible via fully code comments/docblocs). We’ve also written a collection of user guides to accompany the API docs to give more context and worked examples where necessary.
 
-### Full support for JSON schema
+### Conformance to JSON schema specification
 
 In-line with our endeavours to be more standards-compliant across the board, we have updated all schemas used by the authoring tool to conform to the JSON schema specification (draft 2020-12 at time of writing).
 
 This brings with it many advantages:
 - More familiar to developers
-- Fully documented (by the maintainers of the spec)
-- Regularly updated (with a view to it becoming a web standard)
-- Improved validation attributes (to restrict possible values)
-- Supported by many third-party libraries (e.g. validators, form renderers)
+- Fully documented by the maintainers of the spec
+- Regularly updated, with a view to it becoming a web standard
+- Flexible validation features
+- Good support from many third-party libraries (e.g. validators, form renderers)
 
 ### Improved app configuration
 
