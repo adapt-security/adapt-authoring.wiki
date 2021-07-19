@@ -1,6 +1,6 @@
-The Adapt team is very pleased to announce the release v0.11.0 of the authoring tool!
+The Adapt team is very pleased to announce the landmark release v1.0.0 of the authoring tool!
 
-v0.11.0 marks the biggest change to the codebase since its initial release in 2015; the culmination of several years at the drawing board redesigning the app architecture from the ground up, laying the foundations for features which simply weren’t possible previously.
+v1.0.0 marks the biggest change to the codebase since its initial release in 2015; the culmination of several years at the drawing board redesigning the app architecture from the ground up, laying the foundations for features which simply weren’t possible previously. For this reason, we thought it fitting to give the release an appropriately major version number.
 
 ## Objectives
 
@@ -20,7 +20,7 @@ The application has been split up into a number of small modules according to be
 
 All of these modules are now managed using npm, which makes it trivial to set up installs with custom modules, as well as add/remove/update modules at a later date.
 
-### Consistent and confirmant API
+### Consistent and conformant API
 
 The API for the authoring tool needed to be updated to be more consistent across the application itself, as well as be more conformant to common web standards and best-practices. This covers everything from naming the conventions we use for the API and data returning from the API, to the use of HTTP status codes and a consistent format for error handling. Abstract classes have been added to help with this, allowing developers to extend from these to inherit common functionality without any extra work. 
 
@@ -70,7 +70,7 @@ We wanted to make more use of a continuous integration (CI) pipeline to automate
 
 ## Module list
 
-The restructured application consists of the following separate modules: 
+The restructured app consists of the following separate modules:
 
 - **adapt-authoring-adaptFramework**: deals specifically with using the framework to create the Adapt course output, as well as imports and exports.
 - **adapt-authoring-api**: an abstract module which can be extended by developers in their own modules. Used in many of the core modules.
@@ -99,3 +99,11 @@ The restructured application consists of the following separate modules:
 - **adapt-authoring-ui**: the main app UI
 - **adapt-authoring-usergroups**: adds ability to group users for easier content sharing
 - **adapt-authoring-users**: deals with users
+
+## What next?
+ 
+The new version of the tool is currently in the first alpha iteration. We need as many people as possible to install the new version of the tool and give it a thorough going over to identify all the bugs that will inevitably be in there and report them as Github issues. There ae a number that we've already spotted which are already in the issues list - plesae check through these before reporting new ones.
+ 
+We will fix the issues as quickly as we can. Once we're happy that the site is in a stable state we will declare a public beta which you can, if you're feeling brave, start using with real users. 
+ 
+Once we have a stable release we can return to feature development - of which there's a long backlog that has built up. Hopefully with the new codebase we will should see a marked increase in velocity.
