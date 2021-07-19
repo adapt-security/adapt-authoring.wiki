@@ -12,7 +12,7 @@ After a process of substantial feedback-gathering, we identified the following m
 
 ## Headline features
 
-From the above objectives we created a high-level list of changes:
+From our set of objectives, we created a high-level list of changes:
 
 ### Modular architecture
 
