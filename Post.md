@@ -38,7 +38,7 @@ This includes:
 - Heavy use of promises and async/await (replacing the older callback approach)
 - Move away from ‘var’ variable declarations in favour of let/const to avoid scope pollution etc.
 - Use of arrow functions to avoid scope-based errors
-- Adoption of native loops and other helper functions to replace helper libraries
+- Adoption of native loops and other helper functions, removing the need for third-party helper libraries
 
 What this results in is much cleaner, more readable code with less reliance on third-party helper libraries such as Underscore.js and Async/Q. The new code should also be much less error-prone code thanks to ES6 features such as the scope improvements (e.g. arrow functions).
 
