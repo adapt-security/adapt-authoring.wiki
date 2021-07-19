@@ -16,9 +16,9 @@ From our set of objectives, we created a high-level list of changes:
 
 ### Modular architecture
 
-The application has been split up into a number of small modules according to behaviour. This allows developers to focus their effort more easily, and reduces the need to have a working knowledge of the whole application. 
+The application has been split up into a number of small modules each with well-defined and specific purposes. This allows developers to focus their effort more easily, and reduces the need to have a working knowledge of the whole application. 
 
-All of these modules are now managed using npm, which makes it trivial to set up installs with custom modules, as well as add/remove/update modules at a later date.
+All of these modules are now managed using npm, which makes it easy to set up installs with custom modules, as well as add/remove/update modules at a later date.
 
 ### Consistent and conformant API
 
