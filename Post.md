@@ -48,7 +48,7 @@ One big area which needed improvement was the developer documentation, which con
 
 ### Conformance to JSON schema specification
 
-In-line with our endeavours to be more standards-compliant across the board, we have updated all schemas used by the authoring tool to conform to the JSON schema specification (draft 2020-12 at time of writing).
+In line with our endeavours to be more standards-compliant across the board, we have updated all schemas used by the authoring tool to conform to the JSON schema specification (draft 2020-12 at time of writing).
 
 This brings with it many advantages:
 - More familiar to developers
@@ -102,7 +102,7 @@ The restructured app consists of the following separate modules:
 
 ## What next?
  
-The new version of the tool is currently in the first alpha iteration. We need as many people as possible to install the new version of the tool and give it a thorough going over to identify all the bugs that will inevitably be in there and report them as Github issues. There ae a number that we've already spotted which are already in the issues list - plesae check through these before reporting new ones.
+The new version of the tool is currently in the first alpha iteration. We need as many people as possible to install the new version of the tool and give it a thorough going over to identify all the bugs that will inevitably be in there and report them as GitHub issues. There are a number that we've already spotted which are already in the issues list - please check through these before reporting new ones.
  
 We will fix the issues as quickly as we can. Once we're happy that the site is in a stable state we will declare a public beta which you can, if you're feeling brave, start using with real users. 
  
