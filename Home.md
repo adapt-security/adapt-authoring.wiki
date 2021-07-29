@@ -1,6 +1,8 @@
 ## Welcome to the adapt-authoring wiki!
 
-### [Full API documentation here](http://code.tomtaylor.name/ls/adaptdocs).
+### [Full API documentation here](https://adapt-security.github.io/adapt-authoring-documentation/).
+
+### Supporting docs
 
 - [Restructure proposal](https://github.com/adaptlearning/documentation/blob/master/02_authoring_tool/04_feature_development/server_restructure/proposal.pdf)
 - [Prototype breakdown](https://github.com/adaptlearning/documentation/blob/master/02_authoring_tool/04_feature_development/server_restructure/prototype-breakdown.pdf)
