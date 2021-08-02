@@ -1,0 +1,4 @@
+- No package-locks in individual modules
+- Individual modules should be tagged/released/CHANGELOGged
+- adapt-authoring should maintain current package.json & package-lock.json
+- Modules do not need to be registered on npm
